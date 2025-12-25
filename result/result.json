@@ -1,0 +1,112 @@
+[
+    {
+        "index":  1,
+        "type":  "FUEL",
+        "ip":  "Fuel level:  9 %",
+        "name":  "1 - MNN 11 - Fuel",
+        "status":  "40",
+        "time":  "2024-06-15 00:05:53",
+        "rtt":  "",
+        "count":  8,
+        "downtime":  "2024-06-15 00:05:22"
+    },
+    {
+        "index":  6,
+        "type":  "icmp",
+        "ip":  "10.0.0.32",
+        "name":  "1 - MNN 11 - Router",
+        "status":  "40",
+        "time":  "2024-06-15 00:05:54",
+        "rtt":  "",
+        "count":  8,
+        "downtime":  "2024-06-15 00:05:22"
+    },
+    {
+        "index":  3,
+        "type":  "icmp",
+        "ip":  "10.0.0.1",
+        "name":  "3 - MNN 11 - PNC",
+        "status":  "10",
+        "time":  "2024-06-15 00:05:53",
+        "rtt":  "2 ms",
+        "count":  0,
+        "downtime":  ""
+    },
+    {
+        "index":  8,
+        "type":  "icmp",
+        "ip":  "10.0.0.1",
+        "name":  "3 - MNN 11 - PNC",
+        "status":  "10",
+        "time":  "2024-06-15 00:05:54",
+        "rtt":  "1 ms",
+        "count":  0,
+        "downtime":  ""
+    },
+    {
+        "index":  4,
+        "type":  "icmp",
+        "ip":  "1.1.1.1",
+        "name":  "4 - MNN 12 - Router",
+        "status":  "10",
+        "time":  "2024-06-15 00:05:53",
+        "rtt":  "11 ms",
+        "count":  0,
+        "downtime":  ""
+    },
+    {
+        "index":  9,
+        "type":  "icmp",
+        "ip":  "1.1.1.1",
+        "name":  "4 - MNN 12 - Router",
+        "status":  "10",
+        "time":  "2024-06-15 00:05:54",
+        "rtt":  "11 ms",
+        "count":  0,
+        "downtime":  ""
+    },
+    {
+        "index":  5,
+        "type":  "icmp",
+        "ip":  "9.9.9.9",
+        "name":  "5 - MNN 12 - Switch",
+        "status":  "10",
+        "time":  "2024-06-15 00:05:53",
+        "rtt":  "19 ms",
+        "count":  0,
+        "downtime":  ""
+    },
+    {
+        "index":  10,
+        "type":  "icmp",
+        "ip":  "9.9.9.9",
+        "name":  "5 - MNN 12 - Switch",
+        "status":  "10",
+        "time":  "2024-06-15 00:05:54",
+        "rtt":  "19 ms",
+        "count":  0,
+        "downtime":  ""
+    },
+    {
+        "index":  2,
+        "type":  "icmp",
+        "ip":  "10.0.0.231",
+        "name":  "MNN 11 - Switch",
+        "status":  "10",
+        "time":  "2024-06-15 00:05:53",
+        "rtt":  "2 ms",
+        "count":  0,
+        "downtime":  ""
+    },
+    {
+        "index":  7,
+        "type":  "icmp",
+        "ip":  "10.0.0.231",
+        "name":  "MNN 11 - Switch",
+        "status":  "10",
+        "time":  "2024-06-15 00:05:54",
+        "rtt":  "2 ms",
+        "count":  0,
+        "downtime":  ""
+    }
+]
